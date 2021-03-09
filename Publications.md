@@ -2,7 +2,7 @@ Details about the functionality of MAT-Fly can be found in the following papers.
 
 ### Core Papers
 
-- Giuseppe Silano. [MAT-Fly: an educational platform for simulating Unmanned Aerial Vehicles aimed to detect and track moving objects](https://arxiv.org/abs/1904.00378). Working paper, March 2019.
+- Giuseppe Silano. [MAT-Fly: An Educational Platform for Simulating Unmanned Aerial Vehicles Aimed to Detect and Track Moving Objects](https://giuseppesilano.net/publications/MAT-Fly.pdf). IEEE Access, To Appear.
 
 - Giuseppe Silano and Luigi Iannelli. [An educational simulation platform for Unmanned Aerial Vehicles aimed to detect and track moving objects](https://giuseppesilano.net/publications/automaticaIT_2017.pdf). Automatica.it 2017, national meeting held by [S.I.D.R.A.](http://www.automatica.it/), Milan, Italy, Poster (Interactive session).
 
